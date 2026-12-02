@@ -12,13 +12,18 @@
     padding: 20px;
     color: #2d3748;
   }
-  .container { max-width: 1100px; margin: 0 auto; }
+  .container {
+    max-width: 1100px;
+    margin: 0 auto;
+  }
   .screen { display: none; animation: fadeIn 0.4s ease; }
   .screen.active { display: block; }
   @keyframes fadeIn {
     from { opacity: 0; transform: translateY(20px); }
     to { opacity: 1; transform: translateY(0); }
   }
+
+  /* Главное меню */
   .main-title {
     text-align: center;
     color: white;
@@ -53,15 +58,28 @@
     box-shadow: 0 15px 40px rgba(0,0,0,0.3);
     border-color: #ffd700;
   }
-  .tile-icon { font-size: 3.5rem; margin-bottom: 15px; }
-  .tile-title { font-size: 1.5rem; font-weight: bold; color: #4a5568; margin-bottom: 8px; }
-  .tile-desc { font-size: 1rem; color: #718096; }
+  .tile-icon {
+    font-size: 3.5rem;
+    margin-bottom: 15px;
+  }
+  .tile-title {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #4a5568;
+    margin-bottom: 8px;
+  }
+  .tile-desc {
+    font-size: 1rem;
+    color: #718096;
+  }
   .tile-1 { background: linear-gradient(135deg, #ffd89b, #ff6b6b); }
   .tile-2 { background: linear-gradient(135deg, #a8edea, #fed6e3); }
   .tile-3 { background: linear-gradient(135deg, #d299c2, #fef9d7); }
   .tile-4 { background: linear-gradient(135deg, #89f7fe, #66a6ff); }
   .tile-5 { background: linear-gradient(135deg, #fbc2eb, #a6c1ee); }
   .tile-6 { background: linear-gradient(135deg, #ffecd2, #fcb69f); }
+
+  /* Экраны заданий */
   .task-header {
     background: white;
     border-radius: 20px;
@@ -70,8 +88,16 @@
     box-shadow: 0 8px 25px rgba(0,0,0,0.15);
     text-align: center;
   }
-  .task-title { font-size: 2rem; color: #4a5568; margin-bottom: 10px; font-weight: bold; }
-  .task-instruction { font-size: 1.15rem; color: #718096; }
+  .task-title {
+    font-size: 2rem;
+    color: #4a5568;
+    margin-bottom: 10px;
+    font-weight: bold;
+  }
+  .task-instruction {
+    font-size: 1.15rem;
+    color: #718096;
+  }
   .task-body {
     background: white;
     border-radius: 20px;
@@ -97,6 +123,8 @@
     border-radius: 15px;
     font-weight: 600;
   }
+
+  /* Задания 1-3: слова */
   .words-area {
     display: flex;
     flex-wrap: wrap;
@@ -122,6 +150,7 @@
   }
   .word-btn:hover { transform: scale(1.08); }
   .word-btn.used { opacity: 0.3; pointer-events: none; }
+
   .answer-area {
     display: flex;
     flex-wrap: wrap;
@@ -134,7 +163,11 @@
     border-radius: 15px;
     margin-bottom: 20px;
   }
-  .answer-area .word-btn { background: linear-gradient(135deg, #f093fb, #f5576c); }
+  .answer-area .word-btn {
+    background: linear-gradient(135deg, #f093fb, #f5576c);
+  }
+
+  /* Задание 4: варианты */
   .options-row {
     display: flex;
     flex-wrap: wrap;
@@ -158,6 +191,8 @@
   .option-btn:hover { background: #667eea; color: white; transform: scale(1.05); }
   .option-btn.correct { background: #48bb78; color: white; border-color: #48bb78; }
   .option-btn.wrong { background: #f56565; color: white; border-color: #f56565; }
+
+  /* Задание 5: ввод */
   .answer-input {
     width: 100%;
     padding: 18px;
@@ -168,6 +203,8 @@
     font-family: inherit;
   }
   .answer-input:focus { outline: none; border-color: #764ba2; }
+
+  /* Кнопки */
   .btn {
     padding: 14px 30px;
     font-size: 1.2rem;
@@ -184,13 +221,17 @@
     box-shadow: 0 6px 15px rgba(102,126,234,0.4);
   }
   .btn-primary:hover { transform: translateY(-3px); box-shadow: 0 10px 20px rgba(102,126,234,0.5); }
-  .btn-back { background: #e2e8f0; color: #4a5568; }
+  .btn-back {
+    background: #e2e8f0;
+    color: #4a5568;
+  }
   .btn-back:hover { background: #cbd5e0; }
   .btn-check {
     background: linear-gradient(135deg, #48bb78, #38a169);
     color: white;
     box-shadow: 0 6px 15px rgba(72,187,120,0.4);
   }
+
   .controls {
     display: flex;
     justify-content: space-between;
@@ -198,6 +239,8 @@
     gap: 10px;
     margin-top: 25px;
   }
+
+  /* Обратная связь */
   .feedback {
     text-align: center;
     padding: 20px;
@@ -212,9 +255,24 @@
     0% { transform: scale(0.5); opacity: 0; }
     100% { transform: scale(1); opacity: 1; }
   }
-  .feedback.correct { background: #c6f6d5; color: #22543d; display: block; }
-  .feedback.wrong { background: #fed7d7; color: #742a2a; display: block; }
-  .correct-answer { margin-top: 10px; font-size: 1.2rem; color: #2d3748; font-weight: normal; }
+  .feedback.correct {
+    background: #c6f6d5;
+    color: #22543d;
+    display: block;
+  }
+  .feedback.wrong {
+    background: #fed7d7;
+    color: #742a2a;
+    display: block;
+  }
+  .correct-answer {
+    margin-top: 10px;
+    font-size: 1.2rem;
+    color: #2d3748;
+    font-weight: normal;
+  }
+
+  /* Теория */
   .theory-tabs {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -239,6 +297,7 @@
   .tab-structure { background: linear-gradient(135deg, #a1c4fd, #c2e9fb); color: #2d3748; }
   .tab-examples { background: linear-gradient(135deg, #fbc2eb, #a6c1ee); }
   .theory-tab-icon { font-size: 2.2rem; display: block; margin-bottom: 8px; }
+
   .theory-panel {
     display: none;
     background: #f7fafc;
@@ -248,7 +307,11 @@
     border-left: 6px solid #667eea;
   }
   .theory-panel.open { display: block; }
-  .theory-panel h3 { color: #4a5568; font-size: 1.6rem; margin-bottom: 15px; }
+  .theory-panel h3 {
+    color: #4a5568;
+    font-size: 1.6rem;
+    margin-bottom: 15px;
+  }
   .theory-panel p, .theory-panel li {
     font-size: 1.2rem;
     line-height: 1.7;
@@ -284,7 +347,13 @@
     margin: 12px 0;
     box-shadow: 0 3px 10px rgba(0,0,0,0.08);
   }
-  .use-case-title { font-weight: bold; color: #667eea; font-size: 1.25rem; margin-bottom: 8px; }
+  .use-case-title {
+    font-weight: bold;
+    color: #667eea;
+    font-size: 1.25rem;
+    margin-bottom: 8px;
+  }
+
   @media (max-width: 600px) {
     .main-title { font-size: 2rem; }
     .task-title { font-size: 1.5rem; }
@@ -300,6 +369,8 @@
 </head>
 <body>
 <div class="container">
+
+  <!-- ГЛАВНОЕ МЕНЮ -->
   <div id="menu" class="screen active">
     <h1 class="main-title">🕰️ Past Perfect Adventure</h1>
     <p class="main-subtitle">Choose a task and start your grammar journey!</p>
@@ -336,6 +407,8 @@
       </div>
     </div>
   </div>
+
+  <!-- ЭКРАН ЗАДАНИЯ -->
   <div id="taskScreen" class="screen">
     <div class="task-header">
       <div class="task-title" id="taskTitle"></div>
@@ -347,9 +420,12 @@
       <button class="btn btn-primary" id="nextBtn" onclick="nextItem()">Next →</button>
     </div>
   </div>
+
 </div>
 
 <script>
+// ===== ДАННЫЕ ЗАДАНИЙ =====
+
 const motivationalPhrases = [
   "🌟 Brilliant! You're a grammar star!",
   "🎉 Excellent work! Keep it up!",
@@ -365,6 +441,7 @@ const motivationalPhrases = [
   "🎊 Terrific! You're a grammar genius!"
 ];
 
+// Задание 1: утвердительные
 const task1 = [
   { words: ["She","had","finished","her","homework","before","dinner"], answer: ["She","had","finished","her","homework","before","dinner"] },
   { words: ["They","had","left","the","house","when","it","started","to","rain"], answer: ["They","had","left","the","house","when","it","started","to","rain"] },
@@ -378,6 +455,7 @@ const task1 = [
   { words: ["We","had","visited","Paris","before","2020"], answer: ["We","had","visited","Paris","before","2020"] }
 ];
 
+// Задание 2: отрицательные
 const task2 = [
   { words: ["She","had","not","finished","her","homework","before","dinner"], answer: ["She","had","not","finished","her","homework","before","dinner"] },
   { words: ["They","had","not","left","the","house","when","it","started","to","rain"], answer: ["They","had","not","left","the","house","when","it","started","to","rain"] },
@@ -391,6 +469,7 @@ const task2 = [
   { words: ["We","had","not","visited","Paris","before","2020"], answer: ["We","had","not","visited","Paris","before","2020"] }
 ];
 
+// Задание 3: вопросительные
 const task3 = [
   { words: ["Had","she","finished","her","homework","before","dinner","?"], answer: ["Had","she","finished","her","homework","before","dinner","?"] },
   { words: ["Had","they","left","the","house","when","it","started","to","rain","?"], answer: ["Had","they","left","the","house","when","it","started","to","rain","?"] },
@@ -404,6 +483,7 @@ const task3 = [
   { words: ["Had","we","visited","Paris","before","2020","?"], answer: ["Had","we","visited","Paris","before","2020","?"] }
 ];
 
+// Задание 4: выбор из 3
 const task4 = [
   { sentence: "She ___ her work before I came.", options: ["had finished","has finished","finished"], correct: 0 },
   { sentence: "They ___ when the bell rang.", options: ["had left","have left","left"], correct: 0 },
@@ -417,24 +497,26 @@ const task4 = [
   { sentence: "We ___ Paris before 2020.", options: ["had visited","has visited","visited"], correct: 0 }
 ];
 
-// ИСПРАВЛЕННЫЙ Task 5: 3 утверд. + 3 отриц. + 1 общий вопрос + 3 специальных вопроса
+// Задание 5: ввод полного ответа
 const task5 = [
   { prompt: "She (finish) her homework before dinner.", answer: "She had finished her homework before dinner." },
-  { prompt: "We (cook) dinner by 7 o'clock.", answer: "We had cooked dinner by 7 o'clock." },
-  { prompt: "He (buy) a new car before summer.", answer: "He had bought a new car before summer." },
   { prompt: "They (not/leave) when it started to rain.", answer: "They had not left when it started to rain." },
+  { prompt: "(you/read) the book before the lesson?", answer: "Had you read the book before the lesson?" },
+  { prompt: "We (cook) dinner by 7 o'clock.", answer: "We had cooked dinner by 7 o'clock." },
+  { prompt: "(she/write) the letter before noon?", answer: "Had she written the letter before noon?" },
   { prompt: "I (not/clean) my room before mum came.", answer: "I had not cleaned my room before mum came." },
-  { prompt: "We (not/visit) Paris before 2020.", answer: "We had not visited Paris before 2020." },
   { prompt: "(they/do) the project by Friday?", answer: "Had they done the project by Friday?" },
+  { prompt: "He (buy) a new car before summer.", answer: "He had bought a new car before summer." },
   { prompt: "(what/you/do) before I came?", answer: "What had you done before I came?" },
-  { prompt: "(where/she/go) before the party started?", answer: "Where had she gone before the party started?" },
-  { prompt: "(why/they/leave) before the film ended?", answer: "Why had they left before the film ended?" }
+  { prompt: "We (not/visit) Paris before 2020.", answer: "We had not visited Paris before 2020." }
 ];
 
+// ===== СОСТОЯНИЕ =====
 let currentTask = null;
 let currentIndex = 0;
 let userAnswer = [];
 
+// ===== НАВИГАЦИЯ =====
 function openTask(num) {
   currentTask = num;
   currentIndex = 0;
@@ -449,10 +531,12 @@ function goBack() {
 }
 
 function nextItem() {
-  if (currentTask === 6) return;
+  if (currentTask === 6) return; // для теории Next не работает
   currentIndex++;
   const data = getTaskData();
-  if (currentIndex >= data.length) { currentIndex = 0; }
+  if (currentIndex >= data.length) {
+    currentIndex = 0; // цикл
+  }
   renderTask();
 }
 
@@ -465,11 +549,14 @@ function getTaskData() {
   return [];
 }
 
+// ===== РЕНДЕРИНГ =====
 function renderTask() {
   const body = document.getElementById('taskBody');
   const title = document.getElementById('taskTitle');
   const instr = document.getElementById('taskInstruction');
   const nextBtn = document.getElementById('nextBtn');
+
+  // Показываем/скрываем кнопку Next
   nextBtn.style.display = (currentTask === 6) ? 'none' : 'inline-block';
 
   if (currentTask === 1) {
@@ -505,6 +592,7 @@ function shuffle(arr) {
     const j = Math.floor(Math.random() * (i + 1));
     [a[i], a[j]] = [a[j], a[i]];
   }
+  // избегаем совпадения с правильным порядком
   if (JSON.stringify(a) === JSON.stringify(arr) && a.length > 1) {
     [a[0], a[1]] = [a[1], a[0]];
   }
@@ -515,6 +603,7 @@ function renderWordTask(item) {
   userAnswer = [];
   const body = document.getElementById('taskBody');
   const shuffled = shuffle(item.words);
+
   body.innerHTML = `
     <div class="sentence-counter">Sentence ${currentIndex + 1} of ${getTaskData().length}</div>
     <div class="answer-area" id="answerArea"></div>
@@ -525,6 +614,7 @@ function renderWordTask(item) {
     </div>
     <div class="feedback" id="feedback"></div>
   `;
+
   const wordsArea = document.getElementById('wordsArea');
   shuffled.forEach((w, i) => {
     const btn = document.createElement('button');
@@ -559,7 +649,9 @@ function moveToWords(btn) {
   document.getElementById('feedback').innerHTML = '';
 }
 
-function resetWords() { renderWordTask(getTaskData()[currentIndex]); }
+function resetWords() {
+  renderWordTask(getTaskData()[currentIndex]);
+}
 
 function checkWordAnswer() {
   const answerArea = document.getElementById('answerArea');
@@ -567,11 +659,13 @@ function checkWordAnswer() {
   const userAns = buttons.map(b => b.dataset.word);
   const correct = getTaskData()[currentIndex].answer;
   const fb = document.getElementById('feedback');
+
   if (userAns.length === 0) {
     fb.className = 'feedback wrong';
     fb.innerHTML = "⚠️ Please build the sentence first!";
     return;
   }
+
   if (JSON.stringify(userAns) === JSON.stringify(correct)) {
     const phrase = motivationalPhrases[Math.floor(Math.random() * motivationalPhrases.length)];
     fb.className = 'feedback correct';
@@ -604,6 +698,7 @@ function checkChoice(btn, chosen, correct) {
   const buttons = document.querySelectorAll('#optionsRow .option-btn');
   buttons.forEach(b => b.onclick = null);
   const fb = document.getElementById('feedback');
+
   if (chosen === correct) {
     btn.classList.add('correct');
     const phrase = motivationalPhrases[Math.floor(Math.random() * motivationalPhrases.length)];
@@ -630,11 +725,15 @@ function renderInputTask(item) {
   `;
   const input = document.getElementById('userInput');
   input.focus();
-  input.addEventListener('keypress', e => { if (e.key === 'Enter') checkInput(); });
+  input.addEventListener('keypress', e => {
+    if (e.key === 'Enter') checkInput();
+  });
 }
 
 function normalize(s) {
-  return s.trim().toLowerCase().replace(/\s+/g, ' ').replace(/\s+([.,!?])/g, '$1');
+  return s.trim().toLowerCase()
+    .replace(/\s+/g, ' ')
+    .replace(/\s+([.,!?])/g, '$1');
 }
 
 function checkInput() {
@@ -642,11 +741,13 @@ function checkInput() {
   const fb = document.getElementById('feedback');
   const user = normalize(input.value);
   const correct = normalize(task5[currentIndex].answer);
+
   if (!input.value.trim()) {
     fb.className = 'feedback wrong';
     fb.innerHTML = "⚠️ Please type your answer!";
     return;
   }
+
   if (user === correct) {
     const phrase = motivationalPhrases[Math.floor(Math.random() * motivationalPhrases.length)];
     fb.className = 'feedback correct';
@@ -657,11 +758,18 @@ function checkInput() {
   }
 }
 
+// ===== ТЕОРИЯ =====
 function toggleTheoryPanel(panelId, tabEl) {
   const panel = document.getElementById(panelId);
   const isOpen = panel.classList.contains('open');
-  if (isOpen) { panel.classList.remove('open'); tabEl.classList.remove('active'); }
-  else { panel.classList.add('open'); tabEl.classList.add('active'); }
+  // Переключаем текущую панель
+  if (isOpen) {
+    panel.classList.remove('open');
+    tabEl.classList.remove('active');
+  } else {
+    panel.classList.add('open');
+    tabEl.classList.add('active');
+  }
 }
 
 function renderTheory() {
@@ -669,55 +777,77 @@ function renderTheory() {
   body.innerHTML = `
     <div class="theory-tabs">
       <div class="theory-tab tab-rule" onclick="toggleTheoryPanel('panelRule', this)">
-        <span class="theory-tab-icon">📘</span> Rule
+        <span class="theory-tab-icon">📘</span>
+        Rule
       </div>
       <div class="theory-tab tab-structure" onclick="toggleTheoryPanel('panelStructure', this)">
-        <span class="theory-tab-icon">🧩</span> Structure
+        <span class="theory-tab-icon">🧩</span>
+        Structure
       </div>
       <div class="theory-tab tab-examples" onclick="toggleTheoryPanel('panelExamples', this)">
-        <span class="theory-tab-icon">💬</span> Examples
+        <span class="theory-tab-icon">💬</span>
+        Examples
       </div>
     </div>
+
+    <!-- RULE -->
     <div class="theory-panel" id="panelRule">
       <h3>📘 When do we use Past Perfect?</h3>
-      <p>Past Perfect — это время <strong>«пред-прошлого»</strong>. Мы используем его, когда в прошлом было <strong>два действия</strong>, и одно произошло <strong>раньше другого</strong>.</p>
+      <p>Past Perfect — это время <strong>«пред-прошлого»</strong>. Мы используем его, когда в прошлом было <strong>два действия</strong>, и одно произошло <strong>раньше другого</strong>. То, что случилось раньше, — в Past Perfect, то, что позже, — в Past Simple.</p>
+
       <div class="use-case">
         <div class="use-case-title">1️⃣ Action before another action in the past</div>
+        <p>Одно действие произошло <strong>до</strong> другого действия в прошлом.</p>
         <p><strong>Маркеры:</strong> <em>before, after, when, by the time, as soon as</em></p>
         <div class="example">When I <strong>came</strong> home, my brother <strong>had already eaten</strong> all the pizza. 🍕</div>
       </div>
+
       <div class="use-case">
         <div class="use-case-title">2️⃣ Action completed by a moment in the past</div>
+        <p>Действие завершилось <strong>к определённому моменту</strong> в прошлом.</p>
         <p><strong>Маркеры:</strong> <em>by, by the time, by 5 o'clock, by Friday, by yesterday</em></p>
         <div class="example">By 10 p.m. I <strong>had finished</strong> the new game level. 🎮</div>
       </div>
+
       <div class="use-case">
         <div class="use-case-title">3️⃣ Experience before a moment in the past</div>
+        <p>Говорим о <strong>жизненном опыте</strong> или результате <strong>до момента в прошлом</strong>.</p>
         <p><strong>Маркеры:</strong> <em>never, ever, already, just</em></p>
         <div class="example">She <strong>had never tried</strong> sushi before her birthday party. 🍣</div>
       </div>
+
       <div class="use-case">
         <div class="use-case-title">4️⃣ Reason / cause in the past</div>
+        <p>Объясняем <strong>причину</strong> того, что произошло в прошлом.</p>
         <p><strong>Маркеры:</strong> <em>because, so</em></p>
         <div class="example">I was tired because I <strong>had watched</strong> three episodes of the series at night. 📺</div>
       </div>
     </div>
+
+    <!-- STRUCTURE -->
     <div class="theory-panel" id="panelStructure">
       <h3>🧩 How do we form Past Perfect?</h3>
-      <p>Нам нужны только два элемента: вспомогательный глагол <strong>had</strong> и третья форма глагола (<strong>V3</strong>).</p>
+      <p>Всё очень просто! Нам нужны только два элемента: вспомогательный глагол <strong>had</strong> и третья форма глагола (<strong>V3</strong> / Past Participle).</p>
+
       <p style="margin-top:20px;"><strong>✅ Affirmative (+):</strong></p>
       <div class="formula">Subject + had + V3</div>
       <div class="example">She <strong>had finished</strong> her homework before dinner.</div>
+
       <p style="margin-top:20px;"><strong>❌ Negative (−):</strong></p>
       <div class="formula neg">Subject + had not (hadn't) + V3</div>
       <div class="example">They <strong>had not (hadn't) seen</strong> the new film before Friday.</div>
+
       <p style="margin-top:20px;"><strong>❓ Question (?):</strong></p>
       <div class="formula q">Had + subject + V3 ?</div>
       <div class="example"><strong>Had</strong> you <strong>posted</strong> the story before I opened Instagram?</div>
-      <p style="margin-top:20px;"><strong>💡 Важно:</strong> форма <strong>had</strong> одинакова для всех лиц. Третья форма глагола — из таблицы неправильных глаголов или с окончанием <strong>-ed</strong>.</p>
+
+      <p style="margin-top:20px;"><strong>💡 Важно:</strong> форма <strong>had</strong> одинакова для всех лиц (I, you, he, she, we, they). Третья форма глагола берётся из таблицы неправильных глаголов или получается добавлением окончания <strong>-ed</strong>.</p>
     </div>
+
+    <!-- EXAMPLES -->
     <div class="theory-panel" id="panelExamples">
       <h3>💬 Examples from teen life</h3>
+
       <div class="example">🎮 I <strong>had finished</strong> the level before my mum called me for dinner.</div>
       <div class="example">📺 She <strong>had watched</strong> all the seasons before the new one came out.</div>
       <div class="example">📱 They <strong>had already posted</strong> the story when I opened Instagram.</div>
